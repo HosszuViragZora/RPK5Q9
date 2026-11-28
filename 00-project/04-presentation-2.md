@@ -75,3 +75,8 @@ Igen.
 ## Hogyan döntsünk? Van valami plusz?
 <!--@gap 4-->
  ScottPlot Könyvtár
+---
+
+Köszönöm a figyelmet!
+
+---
