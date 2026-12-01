@@ -76,6 +76,18 @@ Igen.
 <!--@gap 4-->
  ScottPlot Könyvtár
 ---
+## Kezdeti felhasználói út
+
+        --->  Generáló
+    Menü 
+        ---> Statisztikák
+
+---
+## Megvalósítási terv 2. félévre
+
+Prorotípus kötelező elemekkel
+
+---
 
 Köszönöm a figyelmet!
 
